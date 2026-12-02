@@ -10,7 +10,7 @@ For questions, feedback, or bug reports:
 
 #### Panel gone blank?
 
-After a Mac wakes from sleep, the panel can sometimes come back solid black. Your work is fine, the panel has just lost what it draws on. Choose **Reload Panel** from the same menu to bring it straight back, no need to close and reopen it.
+After a Mac wakes from sleep, the panel can sometimes come back solid black. Your work is fine, the panel has just lost what it draws on. Choose **Reload Panel** from the same menu to bring it straight back, no need to close and reopen it. You land right where you were: the same file, the same folders open, inside the same comp, scrolled to the same spot. Anything you had ticked starts fresh.
 
 > Reload Panel does nothing while an import is running, so it can never interrupt one halfway through.
 
