@@ -2,6 +2,30 @@
 
 ---
 
+### v1.5.0 - December 2, 2026
+
+<h3 style="color:#EB6669">ADDED</h3>
+
+* **Replace layers:** swap any layer in your comps for incoming layers or a new source, and expressions follow. See [Inside a comp](features.md#inside-a-comp).
+* **Pick a place inside a comp:** drop items or layers between any two layers of a comp. See [Inside a comp](features.md#inside-a-comp).
+* **Motion Graphics templates:** open .MOGRT files made in After Effects and import from them like any project. See [Browse & Import](features.md#browse-import).
+* **Layer conflicts:** choose Replace, Use Current or Keep Both when a copied layer's name is already in the comp. See [Layer Import](features.md#layer-conflicts).
+* **Folder previews:** preview everything in a folder from its own eye. See [Previews](features.md#previews).
+* **Reload Panel:** bring a blank panel back from its menu, without closing it. See [Support](support.md).
+
+<h3 style="color:#EB6669">CHANGED</h3>
+
+* **One undo for layers:** layers copied into an existing comp now undo with the rest of the import. See [Undo Behavior](features.md#undo).
+* **New folders:** folders made in the Target Picker now sort by name and become the target straight away.
+* **Easier tooltips:** hover anywhere along a row to see its tooltip.
+
+<h3 style="color:#EB6669">FIXED</h3>
+
+* **Parented layers:** layers copied into a comp now keep their exact size and position under their parent.
+* **Moved footage:** footage that moved along with a shared project folder is now found.
+
+---
+
 ### v1.4.1 - October 12, 2026
 
 <h3 style="color:#EB6669">CHANGED</h3>

@@ -28,10 +28,15 @@ That includes whatever your selection reaches through an **expression**, which n
 | Type | What you browse | What gets imported |
 | ---- | --------------- | ------------------ |
 | `.aep` / `.aet` | Full project tree: comps, folders, all footage | Selected items + their real comp/footage dependencies |
+| `.mogrt` | The project inside the template | Same as `.aep` |
 | `.psd` / `.psb` | Layers of the document | Selected layers as individual footage items |
 | `.ai` | Layers / artboards of the document | Selected layers as individual footage items |
 
 Templates (`.aet`) open exactly like projects. If a file won't open, the panel says why in plain words and offers a way out, like picking another file or dropping a missing one from Recent.
+
+**Motion Graphics templates** (`.mogrt`) open like projects too, so a template someone on your team exported is a library you can take pieces from. A `.mogrt` carries a whole After Effects project and its footage inside it, which the panel unpacks once, quietly, the first time you open it. The tree, previews and imports all work from that copy, while Recent and the change dot stay on the `.mogrt` you know. Its footage is always copied into your project when you import, since the unpacked copy isn't somewhere your project should depend on. See [External Assets](features.md#external-assets).
+
+> Only templates made in After Effects can be opened. A `.mogrt` exported from Premiere Pro holds no After Effects project, and the panel tells you so.
 
 > The import itself is not undoable. To remove one, undo the merge (Cmd+Z/Ctrl+Z once), which parks everything into a labeled folder at the project root, then delete that folder. See [Undo Behavior](features.md#undo).
 
@@ -102,7 +107,21 @@ Check a layer and the same **crosshair icon** appears. Here it offers only the c
 
 > **The destination applies to the whole comp, not to one layer.** Setting it on any row sets it for every layer picked from that comp, because layers scattered across several destinations would lose the parenting and track mattes tying them together.
 
-Copied layers land at the top of the destination comp, keeping their original stacking order, and their parenting and track mattes are rebuilt after the move.
+Copied layers land at the top of the destination comp, keeping their original stacking order, and their parenting and track mattes are rebuilt after the move. Want them somewhere else in the stack, or in place of a layer that's already there? Open the comp in the picker and pick the spot. See [Inside a comp](features.md#inside-a-comp).
+
+<h4 id="layer-conflicts">When the comp already has a layer of that name</h4>
+
+A layer arriving in a comp that already has one of the same name is put to you, rather than After Effects quietly numbering the copy and leaving you with both:
+
+| Your answer | What happens |
+| ----------- | ------------ |
+| **Replace** | The incoming layer takes the existing one's place in the stack, its name and its lock. Children, track mattes and effect layer controls that pointed at the old layer now point at the new one, and expressions keep working since the name is the same. |
+| **Use Current** | Nothing is copied, and your layer stands in for the incoming one, so incoming layers parented to it, or using it as a matte, link to yours. Handy when the comp already has the rig's controller. |
+| **Keep Both** | The copy comes in numbered (`Logo 2`), so `thisComp.layer("Logo")` always means the one you already had. |
+
+Tick **Apply to all** to settle the rest of the import the same way. It's the same answer the Item Already Exists dialog uses, since a copied layer's source, like a null's solid, arrives as an item and can clash too.
+
+> Essential Graphics properties that belonged to a replaced layer can't be carried over, so the import summary warns you when the comp has any.
 
 #### What comes with a layer
 
@@ -174,6 +193,16 @@ Comps are rendered by After Effects in the background, so your own project stays
 
 > Comp previews render small, about 640 pixels on the long side, over the comp's background color, just like the Composition viewer. Missing footage shows as color bars rather than stopping the preview.
 
+#### Whole folders
+
+Folders have an eye too. Click it and everything inside that needs rendering, in subfolders as well, is queued up, so you can go and make a coffee and come back to a library you can browse at a glance. Each item still renders on its own, and its row shows its progress. The folder opens so you can watch them arrive.
+
+- **Up to date**: anything with a current preview is skipped. OPT/ALT + click renders them all again.
+- **Filters**: items your filters are hiding are left out, the same as with the folder's checkbox.
+- **Cancel**: click the folder's eye while it spins to stop all of them. Only the folder you clicked, and the folders inside it, spin.
+
+The eye turns **blue** once every preview inside is ready. Images show straight from their files, so a folder of images is blue from the start, and so is an image's own eye.
+
 #### Footage
 
 Footage previews too. Images show the moment you hover them. Everything else is made the first time you click the eye, usually in a second or two, and saved like a comp preview, so hovering plays it from then on.
@@ -222,9 +251,32 @@ The picker has its own search and filters for finding a target in a large projec
 
 <img src="assets/features-targeticon_active.svg" alt="The Target Icon" class="doc-illustration bare icon" />
 
+<h4 id="inside-a-comp">Inside a comp</h4>
+
+Sometimes the right target isn't a comp, it's a layer you want to swap out, or a spot between two. Every comp in the picker has the same **`>`** arrow as the main tree, which opens it right there: its layers top to bottom, numbered, with a breadcrumb back. A precomp layer has an arrow of its own, so you can keep going down.
+
+The **gap** between two layers is a pick of its own, and so are the gaps above the first layer and below the last. Hover one and a blue line shows where things will go; pick it and the line gets thicker. Picking the comp's own row still means what it always did.
+
+<img src="assets/features-picker-inside-comp.svg" alt="The Target Picker opened inside a comp, with the gap between two layers picked as a thick blue line" class="doc-illustration bare compact" />
+
+| What you're importing | Pick a gap | Pick a layer |
+| --------------------- | ---------- | ------------ |
+| **A comp or footage item** | It arrives as a new layer right there. | It becomes that layer's source, the way OPT/ALT dragging onto a layer works in After Effects. The layer keeps its transforms, effects, keyframes, timing and lock, and takes the item's name. |
+| **Layers** | They go in right there, in their original order. | They replace it. The top one takes its place, its lock, its children and its mattes, keeping its own name, and the rest go in right under it. |
+
+Only a layer with a source can take a new one, so text, shape, camera, light, null and adjustment layers are dimmed when you're placing an item.
+
+<img src="assets/features-picker-replace-layer.svg" alt="A layer picked to be replaced in the Target Picker, with Keep target layer in point ticked" class="doc-illustration bare compact" />
+
+**Keep target layer in point**, at the bottom of the picker, lines the incoming layers up in time with the layer they replace: the top one starts where it started, and the rest keep their timing relative to it. It's off by default.
+
+> **Expressions follow the new name.** Anything that named the replaced layer, `thisComp.layer("Body")` in that comp or `comp("Character").layer("Body")` anywhere in your project, is rewritten before the old layer goes, so nothing is left pointing at a layer that isn't there. One Cmd+Z/Ctrl+Z takes all of it back.
+
+The comp can change between picking and importing, so the pick remembers the layer by name as well as by position. If that layer is gone by the time you import, nothing is replaced and the summary says so.
+
 #### Making the folder you actually want
 
-If the right destination doesn't exist yet, build it here. **New Folder** adds one inside whatever is selected, ready to be named.
+If the right destination doesn't exist yet, build it here. **New Folder** adds one inside whatever is selected, at the top where you can see it, ready to be named. Once it has a name it moves to where After Effects will file it, and it's already picked as the target. Click **New Folder** again and the next one goes inside it, just like in the Project panel.
 
 <img src="assets/features-new-folder.svg" alt="A new folder staged in the Target Picker, with its delete and target icons" class="doc-illustration bare compact" />
 
@@ -367,6 +419,8 @@ Tick **Apply to all** to settle the rest of the import the same way. Your answer
 
 PSD and AI files brought in as individual layers are covered too: copying one relinks every layer taken from it.
 
+Footage from a [Motion Graphics template](features.md#browse-import) is always copied, so for a `.mogrt` the dialog offers **Copy to Project** and **Cancel** only.
+
 > This only runs on a saved project, since the panel needs your project's location to know what counts as external.
 
 ---
@@ -406,7 +460,7 @@ The import happens in two phases, which undo differently:
 | ----- | :-------: | ----- |
 | **Import** | No | Brings the reduced project into AE. Cannot be reversed via Cmd+Z. |
 | **Merge** | Yes | Every move, replace, and rename collapses into a single Undo step. |
-| **Layers copied into an existing comp** | Yes, separately | Not part of that single step. After Effects refuses to copy a layer carrying a parent or a linked expression while an undo group is open, so these are made outside one and become After Effects' own undo entries. Cmd+Z/Ctrl+Z again after undoing the merge to walk them back out. Imports that set no destination comp are unaffected. |
+| **Layers copied into an existing comp** | Yes | Part of that same single step, along with everything done to place them: replacing a layer, renaming it, and the expressions that follow the new name. |
 
 **To fully discard an import:**
 1. Undo the merge: Cmd+Z/Ctrl+Z **once**. This parks everything back into a single labeled folder at the project root (named after the source file, suffixed `(not merged)` if anything was left unmatched).

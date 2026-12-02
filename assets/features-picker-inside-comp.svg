@@ -1,0 +1,79 @@
+<svg viewBox="0 0 400 194" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family="Arial">
+  <defs>
+    <!-- Literal layer icons from client/main.js (LAYER_ICON_SVG / TYPE_ICON_SVG),
+         shown at 12x12 out of a 24x24 viewBox, hence scale 0.5. -->
+    <g id="ic-scaffold"><g transform="scale(0.5) translate(-12,-12)" fill="none" stroke="#9a9a9a" stroke-width="2">
+      <path d="M4 4h16v16H4V4z"/>
+    </g></g>
+    <g id="ic-shape"><g transform="scale(0.5) translate(-12,-12)" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-linejoin="round">
+      <path d="M12 3l9 16H3l9-16z"/>
+    </g></g>
+    <g id="ic-solid"><g transform="scale(0.5) translate(-12,-12)" fill="#9a9a9a">
+      <path d="M3 3h18v18H3V3z"/>
+    </g></g>
+    <g id="ic-comp"><g transform="scale(0.5) translate(-12,-12)" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+    </g></g>
+    <!-- .drill-btn: a 16px boxed square holding the 8px chevron -->
+    <g id="drill">
+      <rect x="-7.5" y="-7.5" width="15" height="15" rx="3" fill="none" stroke="#3a3a3a"/>
+      <path d="M-1,-2.5 L1.5,0 L-1,2.5" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- .modal-tree-wrap -->
+  <rect x=".5" y=".5" width="399" height="193" rx="6" fill="#2b2b2b" stroke="#3a3a3a"/>
+
+  <!-- .picker-crumbs: back button, the project, then the comp opened -->
+  <rect x="11.5" y="11.5" width="19" height="19" rx="4" fill="#232323" stroke="#3a3a3a"/>
+  <path d="M22.25,17.25 L18.5,21 L22.25,24.75" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="37" y="25" fill="#9a9a9a" font-size="11">Scene_01_v01.aep</text>
+  <text x="137" y="25" fill="#9a9a9a" fill-opacity=".5" font-size="11">/</text>
+  <text x="147" y="25" fill="#e0e0e0" font-size="11" font-weight="700">Character</text>
+  <line x1="5" y1="36.5" x2="395" y2="36.5" stroke="#1c1c1c"/>
+
+  <!-- Layer rows, 25px apart (24px row + 1px divider). x follows the row's
+       own layout: index right-aligned at 25, swatch 32-40, icon centred at
+       53, name at 66, all 7px apart. -->
+  <g font-size="12">
+    <text x="25" y="53" fill="#9a9a9a" font-size="10" text-anchor="end">1</text>
+    <rect x="32" y="45" width="8" height="8" rx="2" fill="#B53838"/>
+    <use xlink:href="#ic-scaffold" href="#ic-scaffold" x="53" y="49"/>
+    <text x="66" y="53" fill="#e0e0e0">Eyes Null</text>
+    <line x1="5" y1="61.5" x2="395" y2="61.5" stroke="#1c1c1c"/>
+
+    <text x="25" y="78" fill="#9a9a9a" font-size="10" text-anchor="end">2</text>
+    <rect x="32" y="70" width="8" height="8" rx="2" fill="#677DE0"/>
+    <use xlink:href="#ic-comp" href="#ic-comp" x="53" y="74"/>
+    <text x="66" y="78" fill="#e0e0e0">Head</text>
+    <use xlink:href="#drill" href="#drill" x="381" y="74"/>
+    <line x1="5" y1="86.5" x2="395" y2="86.5" stroke="#1c1c1c"/>
+
+    <text x="25" y="103" fill="#9a9a9a" font-size="10" text-anchor="end">3</text>
+    <rect x="32" y="95" width="8" height="8" rx="2" fill="#677DE0"/>
+    <use xlink:href="#ic-shape" href="#ic-shape" x="53" y="99"/>
+    <text x="66" y="103" fill="#e0e0e0">Body</text>
+    <line x1="5" y1="111.5" x2="395" y2="111.5" stroke="#1c1c1c"/>
+
+    <text x="25" y="128" fill="#9a9a9a" font-size="10" text-anchor="end">4</text>
+    <rect x="32" y="120" width="8" height="8" rx="2" fill="#677DE0"/>
+    <use xlink:href="#ic-shape" href="#ic-shape" x="53" y="124"/>
+    <text x="66" y="128" fill="#e0e0e0">Shadow</text>
+    <line x1="5" y1="136.5" x2="395" y2="136.5" stroke="#1c1c1c"/>
+
+    <text x="25" y="153" fill="#9a9a9a" font-size="10" text-anchor="end">5</text>
+    <rect x="32" y="145" width="8" height="8" rx="2" fill="#B53838"/>
+    <use xlink:href="#ic-scaffold" href="#ic-scaffold" x="53" y="149"/>
+    <text x="66" y="153" fill="#e0e0e0">Character CTRL</text>
+    <line x1="5" y1="161.5" x2="395" y2="161.5" stroke="#1c1c1c"/>
+
+    <text x="25" y="178" fill="#9a9a9a" font-size="10" text-anchor="end">6</text>
+    <rect x="32" y="170" width="8" height="8" rx="2" fill="#B53838"/>
+    <use xlink:href="#ic-solid" href="#ic-solid" x="53" y="174"/>
+    <text x="66" y="178" fill="#e0e0e0">Paper (guide)</text>
+  </g>
+
+  <!-- The picked gap between Body and Shadow: .picker-gap.selected, a 4px
+       accent line inset 6px from the row's edges. -->
+  <rect x="11" y="110" width="378" height="4" rx="2" fill="#4d9fff"/>
+</svg>

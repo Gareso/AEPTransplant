@@ -8,4 +8,10 @@ For questions, feedback, or bug reports:
 
 <img src="assets/support-context-menu.svg" alt="The panel's context menu, with Support submenu open showing Contact Support, Provide Feedback, Request Feature, and Report Bug" class="doc-illustration bare modal"/>
 
+#### Panel gone blank?
+
+After a Mac wakes from sleep, the panel can sometimes come back solid black. Your work is fine, the panel has just lost what it draws on. Choose **Reload Panel** from the same menu to bring it straight back, no need to close and reopen it.
+
+> Reload Panel does nothing while an import is running, so it can never interrupt one halfway through.
+
 Thanks so much for using AEP Transplant!

@@ -1,0 +1,73 @@
+<svg viewBox="0 0 400 234" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family="Arial">
+  <defs>
+    <!-- Literal layer icons from client/main.js, 12x12 out of 24x24: scale 0.5. -->
+    <g id="rl-scaffold"><g transform="scale(0.5) translate(-12,-12)" fill="none" stroke="#9a9a9a" stroke-width="2">
+      <path d="M4 4h16v16H4V4z"/>
+    </g></g>
+    <g id="rl-shape"><g transform="scale(0.5) translate(-12,-12)" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-linejoin="round">
+      <path d="M12 3l9 16H3l9-16z"/>
+    </g></g>
+    <g id="rl-comp"><g transform="scale(0.5) translate(-12,-12)" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+    </g></g>
+    <g id="rl-drill">
+      <rect x="-7.5" y="-7.5" width="15" height="15" rx="3" fill="none" stroke="#3a3a3a"/>
+      <path d="M-1,-2.5 L1.5,0 L-1,2.5" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- The picker's crosshair, 13x13 out of 24x24, in the accent once picked -->
+    <g id="rl-target"><g transform="scale(0.5417) translate(-12,-12)" fill="none" stroke="#4d9fff" stroke-width="2">
+      <circle cx="12" cy="12" r="7"/><line x1="12" y1="1" x2="12" y2="23"/><line x1="1" y1="12" x2="23" y2="12"/>
+    </g></g>
+  </defs>
+
+  <!-- .modal-panel -->
+  <rect x=".5" y=".5" width="399" height="233" rx="8" fill="#232323" stroke="#444"/>
+  <text x="14.5" y="27" fill="#e0e0e0" font-size="12" font-weight="700">Target for “Body v2”</text>
+
+  <!-- .modal-tree-wrap, opened inside the Character comp -->
+  <rect x="14.5" y="38.5" width="371" height="142" rx="6" fill="#2b2b2b" stroke="#3a3a3a"/>
+  <rect x="25.5" y="49.5" width="19" height="19" rx="4" fill="#232323" stroke="#3a3a3a"/>
+  <path d="M36.25,55.25 L32.5,59 L36.25,62.75" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="51" y="63" fill="#9a9a9a" font-size="11">Scene_01_v01.aep</text>
+  <text x="151" y="63" fill="#9a9a9a" fill-opacity=".5" font-size="11">/</text>
+  <text x="161" y="63" fill="#e0e0e0" font-size="11" font-weight="700">Character</text>
+  <line x1="19" y1="74.5" x2="381" y2="74.5" stroke="#1c1c1c"/>
+
+  <g font-size="12">
+    <text x="39" y="91" fill="#9a9a9a" font-size="10" text-anchor="end">2</text>
+    <rect x="46" y="83" width="8" height="8" rx="2" fill="#677DE0"/>
+    <use xlink:href="#rl-comp" href="#rl-comp" x="67" y="87"/>
+    <text x="80" y="91" fill="#e0e0e0">Head</text>
+    <use xlink:href="#rl-drill" href="#rl-drill" x="367" y="87"/>
+    <line x1="19" y1="99.5" x2="381" y2="99.5" stroke="#1c1c1c"/>
+
+    <!-- Body, the layer picked to be replaced: .picker-row.selected -->
+    <rect x="19.5" y="100.5" width="361" height="23" rx="4" fill="#4d9fff" fill-opacity=".18" stroke="#4d9fff"/>
+    <text x="39" y="116" fill="#9a9a9a" font-size="10" text-anchor="end">3</text>
+    <rect x="46" y="108" width="8" height="8" rx="2" fill="#677DE0"/>
+    <use xlink:href="#rl-shape" href="#rl-shape" x="67" y="112"/>
+    <text x="80" y="116" fill="#e0e0e0">Body</text>
+    <use xlink:href="#rl-target" href="#rl-target" x="368.5" y="112"/>
+    <line x1="19" y1="124.5" x2="381" y2="124.5" stroke="#1c1c1c"/>
+
+    <text x="39" y="141" fill="#9a9a9a" font-size="10" text-anchor="end">4</text>
+    <rect x="46" y="133" width="8" height="8" rx="2" fill="#677DE0"/>
+    <use xlink:href="#rl-shape" href="#rl-shape" x="67" y="137"/>
+    <text x="80" y="141" fill="#e0e0e0">Shadow</text>
+    <line x1="19" y1="149.5" x2="381" y2="149.5" stroke="#1c1c1c"/>
+
+    <text x="39" y="166" fill="#9a9a9a" font-size="10" text-anchor="end">5</text>
+    <rect x="46" y="158" width="8" height="8" rx="2" fill="#B53838"/>
+    <use xlink:href="#rl-scaffold" href="#rl-scaffold" x="67" y="162"/>
+    <text x="80" y="166" fill="#e0e0e0">Character CTRL</text>
+  </g>
+
+  <!-- Footer: the In point option (a .filter-checkbox, ticked), Cancel, OK -->
+  <rect x="14.5" y="200.5" width="10" height="10" rx="2.5" fill="#4d9fff" stroke="#4d9fff" stroke-width="1.2"/>
+  <path d="M17.3,205.4 L19.1,207.3 L22.2,202.9" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="28.5" y="209" fill="#9a9a9a" font-size="10">Keep target layer in point</text>
+  <rect x="266.5" y="191.5" width="60" height="28" rx="5" fill="#232323" stroke="#444"/>
+  <text x="296.5" y="209.5" fill="#e0e0e0" font-size="12" text-anchor="middle">Cancel</text>
+  <rect x="334.5" y="191.5" width="52" height="28" rx="5" fill="#4d9fff"/>
+  <text x="360.5" y="209.5" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">OK</text>
+</svg>
