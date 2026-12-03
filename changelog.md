@@ -11,7 +11,7 @@
 * **Motion Graphics templates:** open .MOGRT files made in After Effects and import from them like any project. See [Browse & Import](features.md#browse-import).
 * **Layer conflicts:** choose Replace, Use Current or Keep Both when a copied layer's name is already in the comp. See [Layer Import](features.md#layer-conflicts).
 * **Folder previews:** preview everything in a folder from its own eye. See [Previews](features.md#previews).
-* **Reload Panel:** bring a blank panel back from its menu, without closing it. See [Support](support.md).
+* **Reload Panel:** bring a black panel back from its menu, right where you were. See [Support](support.md).
 
 <h3 style="color:#EB6669">CHANGED</h3>
 
@@ -23,6 +23,7 @@
 
 * **Parented layers:** layers copied into a comp now keep their exact size and position under their parent.
 * **Moved footage:** footage that moved along with a shared project folder is now found.
+* **Newer projects:** a project saved in a newer After Effects now says so when you open it, instead of importing nothing.
 
 ---
 
