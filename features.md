@@ -203,6 +203,15 @@ Folders have an eye too. Click it and everything inside that needs rendering, in
 
 The eye turns **blue** once every preview inside is ready. Images show straight from their files, so a folder of images is blue from the start, and so is an image's own eye.
 
+#### Layers
+
+Inside a comp, layers have an eye too, so you can see exactly what a single text, shape, solid, precomp or footage layer looks like before you take it. The layer plays on its own, the way soloing it in After Effects shows it, from its own in point, and the preview is cropped to the part of the frame it covers, so a small title doesn't turn into a speck in a big empty frame.
+
+- **Still moves like it should**: its parent and track matte come along behind the scenes, so it sits and cuts exactly as it does in the comp.
+- **Hover to play**: once a layer has a preview, hovering its row plays it.
+- **As the comp draws it**: footage layers render too, with their transforms, masks and effects, rather than showing the plain file.
+- **No eye**: nulls, adjustment layers, cameras, lights and audio draw nothing on their own.
+
 #### Footage
 
 Footage previews too. Images show the moment you hover them. Everything else is made the first time you click the eye, usually in a second or two, and saved like a comp preview, so hovering plays it from then on.

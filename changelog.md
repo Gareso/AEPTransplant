@@ -11,6 +11,7 @@
 * **Motion Graphics templates:** open .MOGRT files made in After Effects and import from them like any project. See [Browse & Import](features.md#browse-import).
 * **Layer conflicts:** choose Replace, Use Current or Keep Both when a copied layer's name is already in the comp. See [Layer Import](features.md#layer-conflicts).
 * **Folder previews:** preview everything in a folder from its own eye. See [Previews](features.md#previews).
+* **Layer previews:** preview any layer inside a comp on its own, cropped to fit. See [Previews](features.md#previews).
 * **Reload Panel:** bring a black panel back from its menu, right where you were. See [Support](support.md).
 
 <h3 style="color:#EB6669">CHANGED</h3>
