@@ -103,11 +103,11 @@ By default the layers arrive inside the comp they came from, which travels along
 
 <h4 id="layer-targets">Sending layers into an existing comp</h4>
 
-Check a layer and the same **crosshair icon** appears. Here it offers only the comps in your current project, and the layers are copied into the one you pick instead of arriving in their original comp. If nothing is left in that comp afterwards, it isn't imported at all.
+Check a layer and the same **crosshair icon** appears. Here it offers only the comps in your current project, and the layers are copied into the one you choose instead of arriving in their original comp. If nothing is left in that comp afterwards, it isn't imported at all.
 
 > **The destination applies to the whole comp, not to one layer.** Setting it on any row sets it for every layer picked from that comp, because layers scattered across several destinations would lose the parenting and track mattes tying them together.
 
-Copied layers land at the top of the destination comp, keeping their original stacking order, and their parenting and track mattes are rebuilt after the move. Want them somewhere else in the stack, or in place of a layer that's already there? Open the comp in the picker and pick the spot. See [Inside a comp](features.md#inside-a-comp).
+Click a comp in the picker and it opens with its top line already picked, so **Add to** puts the layers at the top, in their original stacking order, with their parenting and track mattes rebuilt after the move. Want them somewhere else in the stack, or in place of a layer that's already there? Pick that spot instead. See [Inside a comp](features.md#inside-a-comp).
 
 <h4 id="layer-conflicts">When the comp already has a layer of that name</h4>
 
@@ -256,6 +256,8 @@ Click it to point that item at a specific item or folder in your current project
 | **Comp or footage item** | Replaces the targeted item. Layers and expressions referencing it update automatically. |
 | **Folder** | Places the imported item into that folder instead of wherever the merge logic would put it. |
 
+The **OK** button always says what it's about to do, like **Replace “Robot_Rig_v2”** or **Put in “03_ASSETS”**, and the row keeps saying it once the picker closes, with a short blue note such as *replaces → Robot_Rig_v2*. You never have to guess what a target will do.
+
 The picker has its own search and filters for finding a target in a large project, and OPT/ALT + click on any folder arrow collapses or expands all of them. Once a target is set the crosshair turns **blue**; OPT/ALT + click it to clear.
 
 <img src="assets/features-targeticon_active.svg" alt="The Target Icon" class="doc-illustration bare icon" />
@@ -264,7 +266,9 @@ The picker has its own search and filters for finding a target in a large projec
 
 Sometimes the right target isn't a comp, it's a layer you want to swap out, or a spot between two. Every comp in the picker has the same **`>`** arrow as the main tree, which opens it right there: its layers top to bottom, numbered, with a breadcrumb back. A precomp layer has an arrow of its own, so you can keep going down.
 
-The **gap** between two layers is a pick of its own, and so are the gaps above the first layer and below the last. Hover one and a blue line shows where things will go; pick it and the line gets thicker. Picking the comp's own row still means what it always did.
+The **gap** between two layers is a pick of its own, and so are the gaps above the first layer and below the last. Hover one and a blue line shows where things will go; pick it and the line gets thicker.
+
+One rule covers every pick: **a row you pick is replaced, a line you pick is where things go.** Layers can't replace a whole comp, so when you're placing layers, clicking a comp's row simply opens it with the top line picked.
 
 <img src="assets/features-picker-inside-comp.svg" alt="The Target Picker opened inside a comp, with the gap between two layers picked as a thick blue line" class="doc-illustration bare compact" />
 

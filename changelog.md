@@ -19,6 +19,7 @@
 * **One undo for layers:** layers copied into an existing comp now undo with the rest of the import. See [Undo Behavior](features.md#undo).
 * **New folders:** folders made in the Target Picker now sort by name and become the target straight away.
 * **Easier tooltips:** hover anywhere along a row to see its tooltip.
+* **Clearer targets:** the Target Picker's OK button and your rows now say what each target will do. See [Target Picker](features.md#target-picker).
 
 <h3 style="color:#EB6669">FIXED</h3>
 
