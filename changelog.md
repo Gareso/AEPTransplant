@@ -2,7 +2,7 @@
 
 ---
 
-### v1.5.0 - December 2, 2026
+### v1.5.0 - December 5, 2026
 
 <h3 style="color:#EB6669">ADDED</h3>
 
