@@ -135,7 +135,7 @@ A layer is rarely self-contained. Before importing, the panel shows what else ha
 | **Selected Layers Only** | Exactly what you ticked. Parented layers arrive unparented, track mattes and effect layer parameters come in empty, and expressions pointing at layers left behind will error. |
 | **Cancel** | Stops the import. Nothing is read, copied or imported. Escape and clicking outside the dialog do the same. |
 
-Importing whole comps can bring up the same dialog, titled **Import Dependencies**, when their expressions reach comps or footage you didn't pick. There the middle button is **Selected Items Only**: just what you picked, with those expressions left pointing at items that aren't there. If the dialog only has warnings to show, there's nothing extra to choose between, so you'll see **Import** and **Cancel**.
+Importing whole comps can bring up the same dialog, titled **Import Dependencies**, when their expressions reach comps or footage you didn't pick. There the middle button is **Selected Items Only**: just what you picked, with those expressions left pointing at items that aren't there. If nothing extra is coming and the only news is layers whose expressions work out their targets as they play, the dialog is called **Layers to Check** instead. It flags each of those layers so you know which ones to look over once they're in, with just **Import** and **Cancel**.
 
 Four kinds of link are followed, and each is followed all the way, so a parent's parent comes too:
 
