@@ -323,7 +323,7 @@ Tick **Try to merge with current project** before importing and each incoming fo
 
 How the first two rank against each other is set in [Folder Merge Settings](features.md#folder-merge-settings): by default an exact name wins wherever it sits, or you can favor folders higher in your structure.
 
-A folder that finds no match doesn't strand what's inside it. Subfolders keep hunting independently, so a source project that nests everything under one project-named folder still merges cleanly, and whatever remains is carried into the closest matched folder. Only a branch where nothing matches at all is left behind.
+A folder that finds no match doesn't strand what's inside it. Subfolders keep hunting independently, so a source project that nests everything under one project-named folder still merges cleanly, and whatever remains is carried into the closest matched folder. Only a branch where nothing matches at all is left behind, in a folder suffixed `(not merged)`. It sits at the project root, unless you sent the import to a folder with the [Target Picker](features.md#target-picker): then it waits inside that folder, next to the items that need it.
 
 If a same-named item already exists in your project, you'll be prompted:
 

@@ -7,6 +7,7 @@
 <h3 style="color:#EB6669">CHANGED</h3>
 
 * **Clearer dependency check:** the dependency dialog now shows where each layer sits and names its buttons for what you're importing. See [What comes with a layer](features.md#what-comes-with-a-layer).
+* **Leftovers stay with your import:** anything the merge can't place now waits in the folder you sent the import to. See [Smart Merge](features.md#smart-merge).
 
 <h3 style="color:#EB6669">FIXED</h3>
 
