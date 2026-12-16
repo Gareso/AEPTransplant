@@ -2,6 +2,19 @@
 
 ---
 
+### v1.5.1 - December 17, 2026
+
+<h3 style="color:#EB6669">CHANGED</h3>
+
+* **Clearer dependency check:** the dependency dialog now shows where each layer sits and names its buttons for what you're importing. See [What comes with a layer](features.md#what-comes-with-a-layer).
+
+<h3 style="color:#EB6669">FIXED</h3>
+
+* **Fewer warnings:** importing a whole comp no longer warns about layers that only reach other layers in the same comp.
+* **Leave in Place:** leaving assets in place no longer creates an empty folder next to your project.
+
+---
+
 ### v1.5.0 - December 5, 2026
 
 <h3 style="color:#EB6669">ADDED</h3>
