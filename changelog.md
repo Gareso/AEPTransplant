@@ -7,6 +7,7 @@
 <h3 style="color:#EB6669">ADDED</h3>
 
 * **Preview a whole file:** the eye on a PSD, PSB or AI file row shows every layer together. See [Previews](features.md#previews).
+* **Layer sources into folders:** send the precomps and footage behind the layers you tick straight into a folder.
 
 <h3 style="color:#EB6669">CHANGED</h3>
 
