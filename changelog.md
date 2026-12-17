@@ -11,7 +11,8 @@
 <h3 style="color:#EB6669">CHANGED</h3>
 
 * **Full names on hover:** a name cut short in the panel shows in full in its tooltip.
-* **Tidier Target Picker:** the Target Picker opens with its folders collapsed.
+* **Tidier Target Picker:** the Target Picker opens on the folder your item belongs in, with the rest collapsed.
+* **Clearer layer targets:** each ticked layer says what it will do, and the layer you set the target from is the one that replaces.
 * **Easier arrows:** the arrows that fold folders and files away are easier to click.
 
 <h3 style="color:#EB6669">FIXED</h3>
