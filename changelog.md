@@ -2,6 +2,14 @@
 
 ---
 
+### v1.5.2 - Unreleased
+
+<h3 style="color:#EB6669">FIXED</h3>
+
+* **PSD layers into new folders:** layers aimed at a folder you made in the Target Picker now land in it.
+
+---
+
 ### v1.5.1 - December 17, 2026
 
 <h3 style="color:#EB6669">CHANGED</h3>
