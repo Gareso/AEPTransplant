@@ -4,6 +4,16 @@
 
 ### v1.5.2 - Unreleased
 
+<h3 style="color:#EB6669">ADDED</h3>
+
+* **Preview a whole file:** the eye on a PSD, PSB or AI file row shows every layer together. See [Previews](features.md#previews).
+
+<h3 style="color:#EB6669">CHANGED</h3>
+
+* **Full names on hover:** a name cut short in the panel shows in full in its tooltip.
+* **Tidier Target Picker:** the Target Picker opens with its folders collapsed.
+* **Easier arrows:** the arrows that fold folders and files away are easier to click.
+
 <h3 style="color:#EB6669">FIXED</h3>
 
 * **PSD layers into new folders:** layers aimed at a folder you made in the Target Picker now land in it.
