@@ -2,7 +2,7 @@
 
 ---
 
-### v1.5.2 - Unreleased
+### v1.5.2 - December 19, 2026
 
 <h3 style="color:#EB6669">ADDED</h3>
 
