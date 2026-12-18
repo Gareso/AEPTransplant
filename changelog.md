@@ -8,6 +8,7 @@
 
 * **Preview a whole file:** the eye on a PSD, PSB or AI file row shows every layer together. See [Previews](features.md#previews).
 * **Layer sources into folders:** send the precomps and footage behind the layers you tick straight into a folder.
+* **Select Active Comp:** pick the comp open in your timeline as the target in one click. See [Target Picker](features.md#target-picker).
 
 <h3 style="color:#EB6669">CHANGED</h3>
 

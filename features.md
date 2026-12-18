@@ -264,6 +264,10 @@ The picker has its own search and filters for finding a target in a large projec
 
 <img src="assets/features-targeticon_active.svg" alt="The Target Icon" class="doc-illustration bare icon" />
 
+Most of the time the target is the comp you're already working in, so you don't have to hunt for it. **Select Active Comp**, along the bottom of the tree, names the comp open in your timeline in blue, and one click picks it, opening the folders above it so you can see where it lives. When you're placing layers it opens that comp instead, with the top line picked, ready for OK.
+
+<img src="assets/features-picker-active-comp.svg" alt="The Select Active Comp button along the bottom of the Target Picker's tree, with the comp it picked highlighted above" class="doc-illustration bare compact" />
+
 <h4 id="inside-a-comp">Inside a comp</h4>
 
 Sometimes the right target isn't a comp, it's a layer you want to swap out, or a spot between two. Every comp in the picker has the same **`>`** arrow as the main tree, which opens it right there: its layers top to bottom, numbered, with a breadcrumb back. A precomp layer has an arrow of its own, so you can keep going down.
