@@ -14,6 +14,7 @@
 * **Select Active Comp:** pick the comp open in your timeline as the target in one click. See [Target Picker](features.md#target-picker).
 * **Preview the work area:** CMD + click a comp's eye, or click the work area bar under its preview, to see the part you care about. See [Previews](features.md#previews).
 * **Preview any moment:** click the timeline under a preview to see that part of the comp, or drag through what's showing to scrub it.
+* **Previews that grow:** every part of a comp you render joins its preview, so you only wait for what's new.
 
 <h3 style="color:#EB6669">CHANGED</h3>
 

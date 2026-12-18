@@ -191,7 +191,8 @@ Comps are rendered by After Effects in the background, so your own project stays
 <img src="assets/features-preview-button.svg" alt="The eye button before rendering, while rendering, and with a saved preview" class="doc-illustration bare modal" />
 
 - **Click the eye again** (or **Cancel**): stops a render. One comp renders at a time, and any others you ask for wait their turn.
-- **Render Again**: brings a preview up to date. The popover tells you when the comp, or anything inside it, has changed since the preview was made. OPT/ALT + click the eye does the same.
+- **Render Work Area**: renders whatever part of the comp's work area isn't there yet. Once it all is, the button reads **Re-render Work Area** and renders it fresh.
+- **Up to date**: the popover tells you when the comp, or anything inside it, has changed since the preview was made, and its button brings it up to date. OPT/ALT + click the eye does the same.
 - **×, Escape, or a click anywhere else**: closes the popover. A render carries on in the background.
 - **Gear**: opens [Preview Settings](#preview-settings).
 
@@ -206,7 +207,9 @@ The usual preview shows the start of a comp, but the part you care about is ofte
 - **Scrub**: click inside the blue part to jump to that frame, or drag to scrub through it.
 - **OPT/ALT + click**: renders from that point again, even inside the blue part.
 
-Each of these is saved alongside the usual preview rather than replacing it, so clicking the eye always brings you back to the start. A layer's timeline works the same way, lighter where the layer is.
+Every part you render is added to the same preview, so you only ever wait for what's new. It plays each part in turn, skipping the gaps between them, and clicking the eye brings you back to the start. A layer's timeline works the same way, lighter where the layer is.
+
+To start fresh, render again with OPT/ALT + click, or **Re-render Work Area**. The preview then keeps only what that render makes, so cancelling it leaves your old one just as it was.
 
 > Comp previews render small, about 640 pixels on the long side, over the comp's background color, just like the Composition viewer. Missing footage shows as color bars rather than stopping the preview.
 
@@ -254,7 +257,7 @@ Choose what a preview shows. Open it from the gear in the popover, or from the p
 | **Clear Cache** | Deletes every saved preview. The cache keeps your 400 most recent ones on its own, or as many as fit in 300 MB. |
 | **Enable previews** | Turns previews off altogether: no eye, and nothing plays on hover. Saved previews are kept for when you turn them back on. |
 
-> Changing a setting keeps the previews you already have. Each one says it was made with different settings, and Render Again updates it.
+> Changing a setting keeps the previews you already have. Click a comp's eye and only what the new setting adds is rendered.
 
 ---
 
