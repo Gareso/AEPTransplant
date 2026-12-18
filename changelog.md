@@ -19,6 +19,7 @@
 * **Tidier Target Picker:** the Target Picker opens on the folder your item belongs in, with the rest collapsed.
 * **Clearer layer targets:** each ticked layer says what it will do, and the layer you set the target from is the one that replaces.
 * **Easier arrows:** the arrows that fold folders and files away are easier to click.
+* **Shorter layer names:** layers under a PSD or AI file's row show just their own name, and keep the file name once imported.
 
 <h3 style="color:#EB6669">FIXED</h3>
 
