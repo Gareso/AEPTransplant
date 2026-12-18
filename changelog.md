@@ -6,7 +6,8 @@
 
 <h3 style="color:#EB6669">ADDED</h3>
 
-* **Preview a whole file:** the eye on a PSD, PSB or AI file row shows every layer together. See [Previews](features.md#previews).
+* **Preview a whole file:** the eye on a PSD, PSB or AI file row shows the whole file and previews every layer in it. See [Previews](features.md#previews).
+* **Artboard dividers:** a Photoshop file's layers sit under the name of the artboard they're on.
 * **Layer sources into folders:** send the precomps and footage behind the layers you tick straight into a folder.
 * **Select Active Comp:** pick the comp open in your timeline as the target in one click. See [Target Picker](features.md#target-picker).
 
@@ -20,6 +21,7 @@
 <h3 style="color:#EB6669">FIXED</h3>
 
 * **PSD layers into new folders:** layers aimed at a folder you made in the Target Picker now land in it.
+* **Nested PSD groups:** Photoshop files with deeply nested groups no longer list phantom `</Layer group>` layers.
 
 ---
 

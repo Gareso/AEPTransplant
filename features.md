@@ -32,6 +32,8 @@ That includes whatever your selection reaches through an **expression**, which n
 | `.psd` / `.psb` | Layers of the document | Selected layers as individual footage items |
 | `.ai` | Layers / artboards of the document | Selected layers as individual footage items |
 
+A Photoshop file laid out on **artboards** shows each artboard's name above its layers, so you can tell at a glance which layer belongs where.
+
 Templates (`.aet`) open exactly like projects. If a file won't open, the panel says why in plain words and offers a way out, like picking another file or dropping a missing one from Recent.
 
 **Motion Graphics templates** (`.mogrt`) open like projects too, so a template someone on your team exported is a library you can take pieces from. A `.mogrt` carries a whole After Effects project and its footage inside it, which the panel unpacks once, quietly, the first time you open it. The tree, previews and imports all work from that copy, while Recent and the change dot stay on the `.mogrt` you know. Its footage is always copied into your project when you import, since the unpacked copy isn't somewhere your project should depend on. See [External Assets](features.md#external-assets).
@@ -220,7 +222,7 @@ Footage previews too. Images show the moment you hover them. Everything else is 
 
 - **Images**: PNG, JPEG, GIF, WebP, BMP, SVG and AVIF.
 - **Videos**: MP4 and WebM play as they are. MOV files are usually ProRes, which the panel can't play, so on a Mac the part you're previewing is converted into a small copy first (transparency shows as black, and MOVs in Apple's Animation codec can't be converted). On Windows, After Effects' panels can't play MP4 or MOV at all, so After Effects renders them the same way it renders comps, transparency kept. This needs After Effects 2023 or later.
-- **Photoshop, Illustrator and PDF**: a PSD or AI layer shows just that layer, and a whole file its full artwork. PDFs show their first page, the one After Effects imports.
+- **Photoshop, Illustrator and PDF**: a PSD or AI layer shows just that layer, and a whole file its full artwork. The eye on a PSD or AI file's own row does both in one click: it shows the whole file and makes a preview of every layer in it, so hovering any layer afterwards shows it on its own. PDFs show their first page, the one After Effects imports.
 - **Image sequences**: play their frames, PNG, JPEG and other image sequences as well as Photoshop, Illustrator and PDF ones.
 - **3D models**: GLB, glTF, OBJ and FBX files turn on a turntable, or show a three-quarter view as a still, with their materials and textures. Cinema 4D files show the snapshot Cinema 4D saves inside them, the same one its Content Browser shows.
 
