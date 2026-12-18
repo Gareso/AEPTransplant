@@ -30,6 +30,7 @@
 * **PSD layers into new folders:** layers aimed at a folder you made in the Target Picker now land in it.
 * **Nested PSD groups:** Photoshop files with deeply nested groups no longer list phantom `</Layer group>` layers.
 * **Repeated layer names:** ticking one of several same-named PSD or AI layers now brings in the one you ticked, and its preview shows that layer.
+* **Audio tooltips:** hovering a WAV or other audio file shows its length instead of 0 x 0.
 
 ---
 
