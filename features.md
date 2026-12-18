@@ -32,7 +32,7 @@ That includes whatever your selection reaches through an **expression**, which n
 | `.psd` / `.psb` | Layers of the document | Selected layers as individual footage items |
 | `.ai` | Layers / artboards of the document | Selected layers as individual footage items |
 
-A Photoshop file laid out on **artboards** shows each artboard's name above its layers, so you can tell at a glance which layer belongs where.
+A Photoshop file laid out on **artboards** shows each artboard's name above its layers, so you can tell at a glance which layer belongs where. Its **groups** fold like folders, and ticking a group ticks every layer inside it. Groups are just a way to find your way around the file: After Effects still brings the layers in one by one.
 
 Templates (`.aet`) open exactly like projects. If a file won't open, the panel says why in plain words and offers a way out, like picking another file or dropping a missing one from Recent.
 
@@ -286,6 +286,8 @@ One rule covers every pick: **a row you pick is replaced, a line you pick is whe
 | **Layers** | They go in right there, in their original order. | They replace it. The top one takes its place, its lock, its children and its mattes, keeping its own name, and the rest go in right under it. |
 
 Only a layer with a source can take a new one, so text, shape, camera, light, null and adjustment layers are dimmed when you're placing an item.
+
+This works for the layers of a PSD or AI file opened in the panel too, so a single Photoshop layer can drop straight into the comp that needs it.
 
 <img src="assets/features-picker-replace-layer.svg" alt="A layer picked to be replaced in the Target Picker, with Keep target layer in point ticked" class="doc-illustration bare compact" />
 

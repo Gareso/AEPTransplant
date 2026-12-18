@@ -8,6 +8,8 @@
 
 * **Preview a whole file:** the eye on a PSD, PSB or AI file row shows the whole file and previews every layer in it. See [Previews](features.md#previews).
 * **Artboard dividers:** a Photoshop file's layers sit under the name of the artboard they're on.
+* **Photoshop groups:** fold a PSD's groups like folders, and tick a group to take every layer inside.
+* **PSD and AI layers into comps:** place a layer of a file you opened straight into a comp, or onto a layer it replaces. See [Inside a comp](features.md#inside-a-comp).
 * **Layer sources into folders:** send the precomps and footage behind the layers you tick straight into a folder.
 * **Select Active Comp:** pick the comp open in your timeline as the target in one click. See [Target Picker](features.md#target-picker).
 
