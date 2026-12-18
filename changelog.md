@@ -12,6 +12,8 @@
 * **PSD and AI layers into comps:** place a layer of a file you opened straight into a comp, or onto a layer it replaces. See [Inside a comp](features.md#inside-a-comp).
 * **Layer sources into folders:** send the precomps and footage behind the layers you tick straight into a folder.
 * **Select Active Comp:** pick the comp open in your timeline as the target in one click. See [Target Picker](features.md#target-picker).
+* **Preview the work area:** CMD + click a comp's eye, or click the work area bar under its preview, to see the part you care about. See [Previews](features.md#previews).
+* **Preview any moment:** click the timeline under a preview to see that part of the comp, or drag through what's showing to scrub it.
 
 <h3 style="color:#EB6669">CHANGED</h3>
 
@@ -20,6 +22,7 @@
 * **Clearer layer targets:** each ticked layer says what it will do, and the layer you set the target from is the one that replaces.
 * **Easier arrows:** the arrows that fold folders and files away are easier to click.
 * **Shorter layer names:** layers under a PSD or AI file's row show just their own name, and keep the file name once imported.
+* **Eye hints:** hovering an eye now tells you what clicking it does, and its shortcuts.
 
 <h3 style="color:#EB6669">FIXED</h3>
 

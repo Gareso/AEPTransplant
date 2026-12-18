@@ -195,6 +195,19 @@ Comps are rendered by After Effects in the background, so your own project stays
 - **×, Escape, or a click anywhere else**: closes the popover. A render carries on in the background.
 - **Gear**: opens [Preview Settings](#preview-settings).
 
+Not sure what a click on the eye will do? Hover it for a moment and it tells you, with a line for each shortcut.
+
+#### Other parts of a comp
+
+The usual preview shows the start of a comp, but the part you care about is often somewhere in the middle. The timeline under the preview takes you there: the work area bar on top, just like the one in After Effects, and the whole comp below it, with the part you're watching in blue.
+
+- **Work area**: click the bar, or CMD + click the eye (CTRL on Windows), to preview the comp's work area, up to its first 30 seconds.
+- **Any moment**: click the timeline outside the blue part to preview from there.
+- **Scrub**: click inside the blue part to jump to that frame, or drag to scrub through it.
+- **OPT/ALT + click**: renders from that point again, even inside the blue part.
+
+Each of these is saved alongside the usual preview rather than replacing it, so clicking the eye always brings you back to the start. A layer's timeline works the same way, lighter where the layer is.
+
 > Comp previews render small, about 640 pixels on the long side, over the comp's background color, just like the Composition viewer. Missing footage shows as color bars rather than stopping the preview.
 
 #### Whole folders
@@ -205,7 +218,7 @@ Folders have an eye too. Click it and everything inside that needs rendering, in
 - **Filters**: items your filters are hiding are left out, the same as with the folder's checkbox.
 - **Cancel**: click the folder's eye while it spins to stop all of them. Only the folder you clicked, and the folders inside it, spin.
 
-The eye turns **blue** once every preview inside is ready. Images show straight from their files, so a folder of images is blue from the start, and so is an image's own eye.
+The eye turns **blue** once every preview inside is ready. Images show straight from their files, so an image's own eye is blue from the start, and a folder holding nothing but images has no eye at all.
 
 #### Layers
 

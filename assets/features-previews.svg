@@ -1,4 +1,4 @@
-<svg viewBox="0 0 360 316" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family="Arial">
+<svg viewBox="0 0 360 364" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family="Arial">
   <defs>
     <!-- Icons below are the literal paths client/main.js renders, left in
          their own coordinate space and re-centred + scaled here. -->
@@ -35,7 +35,7 @@
     <clipPath id="stage-clip"><rect x="41" y="75" width="300" height="169" rx="3"/></clipPath>
   </defs>
 
-  <rect x="8" y="8" width="344" height="300" rx="6" fill="#232323" stroke="#3a3a3a"/>
+  <rect x="8" y="8" width="344" height="348" rx="6" fill="#232323" stroke="#3a3a3a"/>
 
   <!-- Tree rows: 24px each from y=16, swatch / checkbox / type icon / name -->
   <g font-size="12">
@@ -95,14 +95,22 @@
     <use xlink:href="#checkbox-off" href="#checkbox-off" x="40" y="268"/>
     <use xlink:href="#type-comp" href="#type-comp" x="60" y="268"/>
     <line x1="12" y1="280" x2="348" y2="280" stroke="#1c1c1c"/>
-    <rect x="16" y="288" width="8" height="8" rx="2" fill="#A89677"/>
+    <rect x="16" y="288" width="8" height="8" rx="2" fill="#A9CBC7"/>
     <use xlink:href="#checkbox-off" href="#checkbox-off" x="40" y="292"/>
-    <use xlink:href="#type-comp" href="#type-comp" x="60" y="292"/>
-    <text x="79" y="296" fill="#e0e0e0">Outro</text>
+    <use xlink:href="#type-media" href="#type-media" x="60" y="292"/>
+    <line x1="12" y1="304" x2="348" y2="304" stroke="#1c1c1c"/>
+    <rect x="16" y="312" width="8" height="8" rx="2" fill="#A89677"/>
+    <use xlink:href="#checkbox-off" href="#checkbox-off" x="40" y="316"/>
+    <use xlink:href="#type-comp" href="#type-comp" x="60" y="316"/>
+    <line x1="12" y1="328" x2="348" y2="328" stroke="#1c1c1c"/>
+    <rect x="16" y="336" width="8" height="8" rx="2" fill="#A89677"/>
+    <use xlink:href="#checkbox-off" href="#checkbox-off" x="40" y="340"/>
+    <use xlink:href="#type-comp" href="#type-comp" x="60" y="340"/>
+    <text x="79" y="344" fill="#e0e0e0">Outro</text>
   </g>
 
   <!-- Popover: right edge on the row's, 4px below it; 6px padding -->
-  <rect x="34.5" y="68.5" width="313" height="210" rx="6" fill="#232323" stroke="#444" filter="url(#popover-shadow)"/>
+  <rect x="34.5" y="68.5" width="313" height="242" rx="6" fill="#232323" stroke="#444" filter="url(#popover-shadow)"/>
 
   <!-- Stage: one frame of the comp, over its background color -->
   <g clip-path="url(#stage-clip)">
@@ -117,10 +125,20 @@
   <circle cx="327" cy="89" r="9" fill="#000" fill-opacity="0.55"/>
   <path d="M1.5 1.5l5 5M6.5 1.5l-5 5" transform="translate(323,85)" fill="none" stroke="#e0e0e0" stroke-width="1.4" stroke-linecap="round"/>
 
-  <!-- Footer: gear, status, action -->
-  <rect x="41.5" y="250.5" width="21" height="21" rx="3" fill="none" stroke="#444"/>
-  <use xlink:href="#gear" href="#gear" x="52" y="261"/>
-  <text x="71" y="265" font-size="11" fill="#9a9a9a">First 2 s</text>
-  <rect x="259.5" y="250.5" width="81" height="21" rx="3" fill="none" stroke="#444"/>
-  <text x="300" y="265" font-size="11" fill="#e0e0e0" text-anchor="middle">Render Again</text>
+  <!-- .preview-timeline, 6px under the stage, as wide as it. A 10 s comp:
+       the work area bar (.preview-wa-bar, 9px; its span 2px in from top and
+       bottom, #6a6a6a) over 3 s to 7.5 s, then the track (.preview-track,
+       14px inside a 1px #444 border on the panel bg #2b2b2b) with the part shown, the first
+       2 s, in the accent #4d9fff at 0.45 and the white playhead at 1.1 s. -->
+  <rect x="131" y="252" width="135" height="5" rx="2" fill="#6a6a6a"/>
+  <rect x="41.5" y="260.5" width="299" height="15" rx="3" fill="#2b2b2b" stroke="#444"/>
+  <rect x="42" y="261" width="60" height="14" fill="#4d9fff" fill-opacity="0.45"/>
+  <rect x="74" y="261" width="1" height="14" fill="#ffffff"/>
+
+  <!-- Footer: gear, status, action, 6px under the timeline -->
+  <rect x="41.5" y="282.5" width="21" height="21" rx="3" fill="none" stroke="#444"/>
+  <use xlink:href="#gear" href="#gear" x="52" y="293"/>
+  <text x="71" y="297" font-size="11" fill="#9a9a9a">First 2 s</text>
+  <rect x="259.5" y="282.5" width="81" height="21" rx="3" fill="none" stroke="#444"/>
+  <text x="300" y="297" font-size="11" fill="#e0e0e0" text-anchor="middle">Render Again</text>
 </svg>
